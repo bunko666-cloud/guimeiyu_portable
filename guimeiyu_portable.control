@@ -1,0 +1,3 @@
+comment = 'guimeiyu_portable: pure SQL/PL/pgSQL portable edition of guimeiyu (Unicode/CJK fuzzy string matching & Taiwan master-data normalization/dedup)'
+default_version = '0.1.0'
+relocatable = false
